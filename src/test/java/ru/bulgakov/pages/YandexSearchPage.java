@@ -16,5 +16,4 @@ public class YandexSearchPage {
         submitButton.shouldBe(visible).click();
         return new YandexSearchResultPage();
     }
-
 }

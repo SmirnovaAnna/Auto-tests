@@ -11,7 +11,7 @@ import ru.bulgakov.pages.WelcomePage;
 import ru.bulgakov.pages.YandexSearchPage;
 
 public class SearchTest {
-    // для проверки цены
+    // проверка цены
      /*@Test
      @DisplayName("Проверить, что цена обучения 47 000 р")
      @Tag("POSITIVE")

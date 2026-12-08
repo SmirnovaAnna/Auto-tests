@@ -11,7 +11,6 @@ public class MainPage {
     private final SelenideElement checkHeading = $("h1#firstHeading");
 
     public MainPage checkAutoTests() {
-
         // Вводим текст в поисковую строку Википедии
         searchAutoTest.setValue("Автоматизированное тестирование");
         // Ждем появления выпадающего списка и кликаем

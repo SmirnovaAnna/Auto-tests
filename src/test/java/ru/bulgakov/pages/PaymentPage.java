@@ -10,7 +10,6 @@ public class PaymentPage {
         $("body").shouldHave(text("Трудоустройство"), Duration.ofSeconds(20));
         return this;
     }
-
     // Проверяем цену
     public PaymentPage checkPrice(String expectedPrice) {
         $("h3[class*='price']").shouldHave(text(expectedPrice));

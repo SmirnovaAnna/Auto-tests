@@ -26,6 +26,7 @@ public class YandexSearchResultPage {
         switchTo().window(1);
         return new WelcomePage();
     }*/
+
     //для Википедии
     public MainPage openLink (String websiteName){
         $(byText(websiteName)).click();
