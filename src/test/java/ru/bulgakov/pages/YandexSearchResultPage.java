@@ -1,14 +1,12 @@
 package ru.bulgakov.pages;
 import com.codeborne.selenide.SelenideElement;
 import static com.codeborne.selenide.Condition.text;
-import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selectors.byText;
 import static com.codeborne.selenide.Selenide.$;
 import static com.codeborne.selenide.Selenide.$$;
 import static com.codeborne.selenide.Selenide.*;
 
 public class YandexSearchResultPage {
-    // private final SelenideElement submit = $("[type=submit]");
     private final SelenideElement notNow = $(byText("Не сейчас"));
     private final SelenideElement buttonContinue = $$("button").findBy(text("Продолжить"));
 

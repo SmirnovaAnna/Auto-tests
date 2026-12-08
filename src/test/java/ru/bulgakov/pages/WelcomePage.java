@@ -2,7 +2,6 @@ package ru.bulgakov.pages;
 import com.codeborne.selenide.SelenideElement;
 import static com.codeborne.selenide.Selenide.*;
 import static com.codeborne.selenide.Selectors.byText;
-
 public class WelcomePage {
     private final SelenideElement lastMenuItem = $$(".t-menu__link-item").last();
     private final SelenideElement trainingLink = $x("/html/body/div[1]/div[42]/div/div/div[32]/div/a");

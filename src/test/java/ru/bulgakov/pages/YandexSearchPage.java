@@ -8,13 +8,11 @@ public class YandexSearchPage {
     private final SelenideElement submitButton = $("[type=submit]");
 
     public YandexSearchPage search (String query){
-
         searchInput.shouldBe(visible).setValue(query);
         return this;
     }
 
     public YandexSearchResultPage submit (){
-
         submitButton.shouldBe(visible).click();
         return new YandexSearchResultPage();
     }

@@ -5,8 +5,7 @@ import static com.codeborne.selenide.Selenide.$;
 
 public class PaymentPage {
 
-    // Проверяем, что на странице есть текст "Т
-    // рудоустройство"
+    // Проверяем, что на странице есть текст "Трудоустройство"
     public PaymentPage checkPageIsLoaded() {
         $("body").shouldHave(text("Трудоустройство"), Duration.ofSeconds(20));
         return this;

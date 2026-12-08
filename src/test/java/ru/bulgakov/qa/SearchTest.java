@@ -2,7 +2,6 @@ package ru.bulgakov.qa;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
-
 import static com.codeborne.selenide.Condition.text;
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selectors.byText;
@@ -12,6 +11,7 @@ import ru.bulgakov.pages.WelcomePage;
 import ru.bulgakov.pages.YandexSearchPage;
 
 public class SearchTest {
+    // для проверки цены
      /*@Test
      @DisplayName("Проверить, что цена обучения 47 000 р")
      @Tag("POSITIVE")
@@ -28,7 +28,7 @@ public class SearchTest {
                  .checkPrice("₽ 47 000.00");
 
     }*/
-
+    //для Википедии
     @Test
     void MyFirstTest ()
     {
@@ -48,19 +48,6 @@ public class SearchTest {
                 .closeDefaultBrowserSelectWindow()
                 .openLink("ru.wikipedia.org")
                 .checkAutoTests();
-
-       /* open("https://ya.ru/");
-        $("#text").setValue("Википедия");
-        $("[type=submit]").click();
-        $(byText("Не сейчас")).click();
-        // нажать "Продолжить"
-        $$("button").findBy(text("Продолжить")).shouldBe(visible).click();
-        $(byText("ru.wikipedia.org")).click();
-        switchTo().window(1);
-        $("#searchInput").setValue("Автоматизированное тестирование");
-        $$(".cdx-menu-item").findBy(text("Автоматизированное тестирование")).shouldBe(visible, Duration.ofSeconds(5)).click();
-        $("h1#firstHeading").shouldHave(text("Автоматизированное тестирование"));
-        sleep(3000);*/
 
     }
 }
